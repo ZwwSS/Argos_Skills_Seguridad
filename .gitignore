@@ -1,0 +1,22 @@
+# Config real con secretos (por si algún día la añades, que no se suba)
+openclaw.json
+*.local.json
+.env
+.env.*
+*.token
+*.key
+*.pem
+
+# Artefactos de escaneos reales
+*.nmap
+*.jsonl
+*.csv
+informes/
+
+# Backups
+*.bak
+*.bak-*
+*.bak.*
+
+# Sistema
+.DS_Store
